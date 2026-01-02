@@ -8,14 +8,6 @@ export default function Footer() {
                 <p className="text-sm">
                     Realizada por {"Mario Bravo"}
                 </p>
-                <a
-                    href="https://www.mariobp.es"
-                    className="text-sm text-blue-400 hover:text-blue-600"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    www.mariobp.es
-                </a>
             </div>
         </footer>
     );
